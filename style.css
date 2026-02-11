@@ -1,0 +1,121 @@
+/* Сброс отступов */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Стили для body */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f5f5f5;
+    color: #333;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Заголовок сайта */
+header {
+    background-color: #4a6fa5;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Навигация */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+/* Псевдоклассы для ссылок */
+nav a:hover {
+    background-color: #3a5a8a;
+}
+
+nav a:active {
+    background-color: #2a4a7a;
+}
+
+nav a:visited {
+    color: #e0e0e0;
+}
+
+/* Основной контент */
+main {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Классы */
+.intro {
+    font-size: 18px;
+    color: #2c5282;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.card {
+    background-color: #e8f4fc;
+    border-left: 5px solid #4a6fa5;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+/* Списки внутри карточек */
+.card ul {
+    margin-left: 20px;
+}
+
+.card li {
+    margin: 10px 0;
+    color: #2d3748;
+}
+
+/* Внешние ссылки */
+.external {
+    color: #2b6cb0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.external:hover {
+    color: #1a4d80;
+    text-decoration: underline;
+}
+
+/* Подвал */
+footer {
+    margin-top: 40px;
+    text-align: center;
+    color: #718096;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    header, main {
+        padding: 20px;
+    }
+}
